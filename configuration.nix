@@ -27,6 +27,8 @@
 
   services.printing.enable = true;
 
+  services.flatpak.enable = true;
+
   users.users.steven = {
     isNormalUser = true;
     extraGroups = [ "wheel" ]; # Enable ‘sudo’ for the user.
@@ -44,12 +46,22 @@
     localNetworkGameTransfers.openFirewall = true;
   };
 
+  # programs.mango.enable = true;
+
   environment.systemPackages = with pkgs; [
     vim
     wget
     alacritty
     git
     wineWowPackages.waylandFull
+    wmenu
+    wl-clipboard
+    wl-clip-persist
+    cliphist
+    xclip
+    grim
+    slurp
+    swaybg
   ];
   
   fonts.packages = with pkgs; [

@@ -15,6 +15,14 @@
     };
   };
 
+  programs.waybar.enable = true;
+
+#  wayland.windowManager.mango = {
+#    enable = true;
+#    settings = "";
+#    autostart.sh = "";
+#  };
+
   home.stateVersion = "25.11";
   programs.bash = {
     enable = true;
@@ -34,3 +42,5 @@
    freetube
   ];
 }
+
+#mango.hmModules.mango
