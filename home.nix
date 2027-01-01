@@ -1,6 +1,8 @@
 { config, pkgs, ... }:
 
 {
+  uninstall = true;
+
   home.username = "steven";
   home.homeDirectory = "/home/steven";
 
@@ -23,6 +25,12 @@ programs.waybar.enable = true;
 #    autostart.sh = "";
 #  };
 
+#qt = {
+#    enable = true;
+#    platformTheme.name = "adwaita";
+ #   style.name = "adwaita-dark";
+ # };
+
   home.stateVersion = "25.11";
   programs.bash = {
     enable = true;
@@ -34,17 +42,17 @@ programs.waybar.enable = true;
   home.packages = with pkgs; [
    lutris
    limo
-   vscode
+   #vscode
    unar
    thunderbird
    vlc
    chromium
-   freetube
+   #freetube
    #heroic
    powershell
    pince
    protontricks
-   pcloud
+   mangohud
   ];
 }
 
